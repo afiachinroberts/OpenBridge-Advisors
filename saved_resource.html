@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<!-- saved from url=(0038)https://app.clickup-embedded-html.com/ -->
+<html lang="en-US" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!--<base href="/">--><base href="."><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><link rel="icon" type="image/png" href="https://app-cdn.clickup.com/assets/favicons/favicon-16x16.png" sizes="16x16"><link rel="icon" type="image/png" href="https://app-cdn.clickup.com/assets/favicons/favicon-32x32.png" sizes="32x32"><link rel="stylesheet" href="./styles-HZYJDFJZ.css" crossorigin="anonymous"><style>.cu-embedded-html__container[_ngcontent-ng-c2868595144]{display:flow-root;width:100%}</style></head><body data-git-sha="b4f290b7d0dcee8ad16e0a53e37c8341c47dd4c8" data-build-version="4.12.6" data-build-time="2026-06-18T06:56:20.214Z"><cu-root ng-version="21.2.6" _nghost-ng-c2868595144=""><div _ngcontent-ng-c2868595144="" class="cu-embedded-html__container">
+
+
+<!-- skill:chrome -->
+<style>
+/* Credit line — bottom-right */
+.design-ui-credit {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  font: 11px/1 system-ui, sans-serif;
+  color: rgba(128,128,128,0.5);
+  pointer-events: none;
+  z-index: 2147483647;
+  transition: opacity 0.4s ease;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+/* Hide chrome on touch devices */
+@media (hover: none) {
+  .design-ui-credit { display: none; }
+}
+
+/* Print fixes */
+@media print {
+  * {
+    transition: none !important;
+    animation: none !important;
+    box-shadow: none !important;
+  }
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .design-ui-credit { display: none !important; }
+}
+
+</style>
+<script data-activated="true">
+(function () {
+    // Chrome UI (hover devices only): credit badge with idle-fade.
+    // Deferred until body exists since the script may run in <head>.
+    function initChromeUI() {
+        if (!matchMedia('(hover: hover)').matches) return;
+
+        var credit = document.createElement('div');
+        credit.className = 'design-ui-credit';
+        credit.setAttribute('aria-hidden', 'true');
+        credit.innerHTML = '\u{1F49C} by ClickUp Brain';
+        document.body.appendChild(credit);
+
+        var timer = null;
+        var fade = function (out) { credit.style.opacity = out ? '0' : ''; };
+        fade(true);
+        var show = function () {
+            fade(false);
+            clearTimeout(timer);
+            timer = setTimeout(function () { fade(true); }, 3000);
+        };
+        document.addEventListener('mousemove', show);
+        show();
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initChromeUI);
+    } else {
+        initChromeUI();
+    }
+})();
+
+</script>
+<!-- /skill:chrome -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenBridge Advisors — Ecosystem Strategy &amp; Partnership Advisory</title>
+<meta name="description" content="OpenBridge Advisors helps founders, organizations, and institutions access the relationships, resources, and strategic partnerships they need to grow.">
+<link href="./css2" rel="stylesheet">
+<style>
+:root {
+  --primary: oklch(28% 0.04 160);
+  --primary-mid: oklch(38% 0.05 160);
+  --primary-light: oklch(94% 0.015 160);
+  --primary-lighter: oklch(97% 0.008 160);
+  --accent: oklch(52% 0.12 45);
+  --accent-hover: oklch(46% 0.12 45);
+  --accent-light: oklch(92% 0.03 45);
+  --warm-bg: oklch(98% 0.006 75);
+  --warm-surface: oklch(99.5% 0.003 75);
+  --text: oklch(18% 0.01 160);
+  --text-secondary: oklch(35% 0.008 160);
+  --text-tertiary: oklch(50% 0.006 160);
+  --text-inverse: oklch(96% 0.005 75);
+  --border: oklch(90% 0.008 75);
+  --border-subtle: oklch(93% 0.005 75);
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 0.3s var(--ease-out);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--warm-bg);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+article p { text-wrap: pretty; }
+h1, h2, h3, h4 { text-wrap: balance; }
+img { max-width: 100%; display: block; }
+
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: oklch(98% 0.006 75 / 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: box-shadow var(--transition);
+}
+.nav.scrolled { box-shadow: 0 2px 24px oklch(0% 0 0 / 0.06); }
+
+.nav-inner {
+  max-width: 1200px; margin: 0 auto; padding: 16px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+
+.nav-logo { font-family: var(--font-display); font-size: 1.25rem; color: var(--primary); text-decoration: none; }
+
+.nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+.nav-links a { font-size: 0.85rem; font-weight: 500; color: var(--text-secondary); text-decoration: none; transition: color var(--transition); }
+.nav-links a:hover { color: var(--text); }
+
+.nav-cta {
+  font-size: 0.85rem; font-weight: 600; color: var(--warm-surface) !important;
+  background: var(--primary); padding: 10px 20px; border-radius: 6px;
+  transition: background var(--transition), transform 0.15s var(--ease-out);
+}
+.nav-cta:hover { background: var(--primary-mid) !important; transform: translateY(-1px); }
+
+.nav-mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+
+.hero { padding: 160px 32px 100px; max-width: 1200px; margin: 0 auto; }
+.hero-content { max-width: 780px; }
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 5.5vw, 4rem);
+  font-weight: 400; line-height: 1.1; color: var(--primary);
+  margin-bottom: 24px; letter-spacing: -0.02em;
+}
+
+.hero-sub { font-size: clamp(1.05rem, 1.5vw, 1.15rem); line-height: 1.75; color: var(--text-secondary); max-width: 600px; margin-bottom: 36px; }
+
+.hero-ctas { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; }
+
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.95rem; font-weight: 600; color: var(--text-inverse);
+  background: var(--accent); padding: 14px 28px; border-radius: 8px;
+  text-decoration: none; transition: background var(--transition), transform 0.15s var(--ease-out);
+}
+.btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+
+.btn-secondary {
+  font-size: 0.95rem; font-weight: 500; color: var(--text-secondary);
+  text-decoration: none; padding: 14px 4px;
+  border-bottom: 1.5px solid var(--border);
+  transition: color var(--transition), border-color var(--transition);
+}
+.btn-secondary:hover { color: var(--text); border-color: var(--text); }
+
+.hero-trust { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.04em; color: var(--text-tertiary); text-transform: uppercase; }
+
+.section-container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.section-pad { padding: 88px 0; }
+.section-pad-lg { padding: 100px 0; }
+.section-header { margin-bottom: 48px; }
+
+.section-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.section-title { font-family: var(--font-display); font-size: clamp(1.85rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--primary); line-height: 1.15; max-width: 650px; }
+.section-subtitle { font-size: 1rem; color: var(--text-secondary); margin-top: 14px; max-width: 560px; line-height: 1.7; }
+
+.what-section { background: var(--warm-surface); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+.what-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.what-item { padding: 28px; background: var(--warm-bg); border-radius: 10px; }
+.what-item h4 { font-family: var(--font-display); font-size: 1.1rem; font-weight: 400; color: var(--text); margin-bottom: 8px; }
+.what-item p { font-size: 0.85rem; color: var(--text-tertiary); line-height: 1.65; }
+
+.services-section { background: var(--primary); color: var(--text-inverse); }
+.services-section .section-eyebrow { color: oklch(70% 0.06 45); }
+.services-section .section-title { color: var(--text-inverse); }
+.services-section .section-subtitle { color: oklch(78% 0.01 160); }
+
+.services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; background: oklch(35% 0.03 160); border-radius: 12px; overflow: hidden; }
+.service-card { background: oklch(24% 0.035 160); padding: 36px 32px; display: flex; flex-direction: column; transition: background var(--transition); }
+.service-card:hover { background: oklch(26% 0.04 160); }
+.service-num { font-size: 0.72rem; font-weight: 700; color: oklch(60% 0.08 45); letter-spacing: 0.06em; margin-bottom: 12px; }
+.service-card h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 400; color: oklch(95% 0.005 75); margin-bottom: 10px; line-height: 1.25; }
+.service-card p { font-size: 0.84rem; color: oklch(70% 0.008 160); line-height: 1.65; }
+.service-card .cta-link { font-size: 0.8rem; font-weight: 600; color: oklch(75% 0.08 45); margin-top: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: color var(--transition); }
+.service-card .cta-link:hover { color: oklch(85% 0.08 45); }
+
+.process-section { background: var(--warm-surface); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+.process-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.process-step { text-align: center; position: relative; }
+.process-step::after { content: ""; position: absolute; top: 24px; right: -10px; width: 20px; height: 1.5px; background: var(--border); }
+.process-step:last-child::after { display: none; }
+.step-icon { width: 48px; height: 48px; border-radius: 50%; background: var(--primary); color: var(--text-inverse); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 0.8rem; font-weight: 700; }
+.process-step h4 { font-size: 0.9rem; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+.process-step p { font-size: 0.78rem; color: var(--text-tertiary); line-height: 1.6; }
+
+.audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.audience-item { padding: 28px; background: var(--warm-surface); border: 1px solid var(--border); border-radius: 10px; transition: transform 0.2s var(--ease-out); }
+.audience-item:hover { transform: translateY(-2px); }
+.audience-item h4 { font-family: var(--font-display); font-size: 1.05rem; font-weight: 400; color: var(--text); margin-bottom: 8px; line-height: 1.3; }
+.audience-item p { font-size: 0.82rem; color: var(--text-tertiary); line-height: 1.65; }
+
+.partners-clients-section { background: var(--primary-lighter); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+.logo-bar { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+.logo-tag { font-size: 0.82rem; font-weight: 500; color: var(--primary-mid); padding: 10px 18px; background: var(--warm-surface); border: 1px solid var(--border); border-radius: 6px; }
+
+.founders-section { background: var(--primary); }
+.founders-section .section-eyebrow { color: oklch(70% 0.06 45); }
+.founders-section .section-title { color: var(--text-inverse); }
+.founders-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.founder-card { background: oklch(24% 0.035 160); border-radius: 12px; padding: 36px; }
+.founder-photo-placeholder { width: 100%; aspect-ratio: 4/3; background: oklch(30% 0.03 160); border-radius: 8px; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: oklch(55% 0.01 160); font-style: italic; }
+.founder-card h3 { font-family: var(--font-display); font-size: 1.3rem; color: oklch(95% 0.005 75); margin-bottom: 4px; }
+.founder-card .role { font-size: 0.8rem; color: oklch(65% 0.01 160); margin-bottom: 14px; }
+.founder-card .bio { font-size: 0.85rem; color: oklch(72% 0.008 160); line-height: 1.7; }
+
+.final-cta { background: var(--accent); padding: 88px 32px; text-align: center; }
+.final-cta-inner { max-width: 600px; margin: 0 auto; }
+.final-cta h2 { font-family: var(--font-display); font-size: clamp(1.85rem, 3.5vw, 2.5rem); font-weight: 400; color: oklch(99% 0.005 75); margin-bottom: 14px; line-height: 1.15; }
+.final-cta .sub { font-size: 0.95rem; color: oklch(92% 0.02 45); margin-bottom: 36px; line-height: 1.7; }
+.final-cta-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.final-cta-links a { font-size: 0.85rem; font-weight: 600; color: var(--accent); background: oklch(99% 0.005 75); padding: 11px 22px; border-radius: 6px; text-decoration: none; transition: transform 0.15s var(--ease-out), box-shadow var(--transition); }
+.final-cta-links a:hover { transform: translateY(-2px); box-shadow: 0 4px 16px oklch(0% 0 0 / 0.12); }
+.final-cta-links a.outline-btn { background: transparent; color: oklch(99% 0.005 75); border: 1.5px solid oklch(99% 0.005 75 / 0.5); }
+.final-cta-links a.outline-btn:hover { background: oklch(99% 0.005 75 / 0.1); }
+
+.footer { background: var(--primary); padding: 48px 32px 32px; color: oklch(70% 0.008 160); }
+.footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+.footer-brand { font-family: var(--font-display); font-size: 1.1rem; color: oklch(90% 0.005 75); margin-bottom: 10px; }
+.footer-tagline { font-size: 0.8rem; color: oklch(55% 0.008 160); line-height: 1.65; max-width: 260px; }
+.footer h5 { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: oklch(55% 0.008 160); margin-bottom: 14px; }
+.footer ul { list-style: none; }
+.footer li { margin-bottom: 7px; }
+.footer a { font-size: 0.82rem; color: oklch(70% 0.008 160); text-decoration: none; transition: color var(--transition); }
+.footer a:hover { color: oklch(90% 0.005 75); }
+.footer-bottom { max-width: 1200px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid oklch(32% 0.02 160); display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: oklch(50% 0.006 160); }
+
+@media (max-width: 1024px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: repeat(3, 1fr); }
+  .process-step:nth-child(3)::after { display: none; }
+  .audience-grid { grid-template-columns: repeat(2, 1fr); }
+  .founders-grid { gap: 24px; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .what-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-mobile-toggle { display: block; }
+  .hero { padding: 130px 24px 72px; }
+  .section-container { padding: 0 24px; }
+  .section-pad { padding: 64px 0; }
+  .section-pad-lg { padding: 72px 0; }
+  .services-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr; }
+  .process-step { text-align: left; display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: start; }
+  .process-step::after { display: none; }
+  .step-icon { margin: 0; }
+  .audience-grid { grid-template-columns: 1fr; }
+  .founders-grid { grid-template-columns: 1fr; }
+  .final-cta { padding: 64px 24px; }
+  .final-cta-links { flex-direction: column; align-items: center; }
+  .footer-inner { grid-template-columns: 1fr; gap: 24px; }
+  .footer-bottom { flex-direction: column; gap: 6px; text-align: center; }
+}
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2.25rem; }
+  .hero-ctas { flex-direction: column; align-items: flex-start; }
+  .service-card { padding: 24px 20px; }
+}
+</style>
+
+
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="https://app.clickup-embedded-html.com/#" class="nav-logo">OpenBridge Advisors</a>
+    <ul class="nav-links">
+      <li><a href="https://app.clickup-embedded-html.com/#about">About</a></li>
+      <li><a href="https://app.clickup-embedded-html.com/#services">Services</a></li>
+      <li><a href="https://app.clickup-embedded-html.com/#process">How It Works</a></li>
+      <li><a href="https://app.clickup-embedded-html.com/#founders">Who We Are</a></li>
+      <li><a href="https://app.clickup-embedded-html.com/#contact" class="nav-cta">Start a Conversation</a></li>
+    </ul>
+    <button class="nav-mobile-toggle" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+  </div>
+</nav>
+
+<section class="hero" id="about">
+  <div class="hero-content">
+    <h1>Your next partnership shouldn't depend on who you already know.</h1>
+    <p class="hero-sub">OpenBridge Advisors helps founders, organizations, and institutions access the relationships, resources, and strategic partnerships they need to grow. We map what's missing, connect what's aligned, and facilitate what's next.</p>
+    <div class="hero-ctas">
+      <a href="https://app.clickup-embedded-html.com/#contact" class="btn-primary">Start a Conversation <span>→</span></a>
+      <a href="https://app.clickup-embedded-html.com/#process" class="btn-secondary">See How It Works</a>
+    </div>
+    <p class="hero-trust">Ecosystem Strategy · Partnership Advisory · Vendor Sourcing · Collaboration Facilitation</p>
+  </div>
+</section>
+
+<section class="what-section section-pad">
+  <div class="section-container">
+    <div class="section-header" style="opacity: 1; transform: translateY(0px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+      <p class="section-eyebrow">What We Solve</p>
+      <h2 class="section-title">You know what you need to build. You just can't find the right people to build it with.</h2>
+    </div>
+    <div class="what-grid">
+      <div class="what-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Finding trustworthy vendors and partners</h4><p>Stop searching endlessly. We connect you with vetted professionals matched to your needs, values, and budget.</p></div>
+      <div class="what-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Turning relationships into action</h4><p>You've met the people. We help you structure the conversations, define roles, and move from introduction to execution.</p></div>
+      <div class="what-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Accessing resources that circulate in private networks</h4><p>Funding, referrals, and partnerships shouldn't depend on who you already know. We open doors with intention.</p></div>
+      <div class="what-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Building authentic community engagement</h4><p>For institutions seeking genuine connection with entrepreneurs, creatives, and underrepresented communities.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services-section section-pad-lg" id="services">
+  <div class="section-container">
+    <div class="section-header" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+      <p class="section-eyebrow">Services</p>
+      <h2 class="section-title">What We Do</h2>
+      <p class="section-subtitle">Six ways we help organizations grow through strategy, relationships, and resource access.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <span class="service-num">01</span>
+        <h3>Ecosystem Strategy &amp; Resource Mapping</h3>
+        <p>We assess your environment, identify gaps, and create a prioritized path forward.</p>
+        <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20474/JGJMTMJ8D4PPZ7UVHB" target="_blank" class="cta-link">Request a Session →</a>
+      </div>
+      <div class="service-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <span class="service-num">02</span>
+        <h3>Partnership Strategy &amp; Development</h3>
+        <p>We help you identify aligned partners, develop value propositions, and plan outreach.</p>
+        <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20474/JGJMTMJ8D4PPZ7UVHB" target="_blank" class="cta-link">Explore Strategy →</a>
+      </div>
+      <div class="service-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <span class="service-num">03</span>
+        <h3>Vendor &amp; Resource Brokerage</h3>
+        <p>We connect you with trusted vendors and specialists from our network or through targeted sourcing.</p>
+        <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20474/JGJMTMJ8D4PPZ7UVHB" target="_blank" class="cta-link">Find Vendors →</a>
+      </div>
+      <div class="service-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <span class="service-num">04</span>
+        <h3>Collaboration Facilitation</h3>
+        <p>We help parties move from a shared idea into a structured, actionable agreement.</p>
+        <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20494/ZJH79VHLO6Q59OOCAT" target="_blank" class="cta-link">Facilitate →</a>
+      </div>
+      <div class="service-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <span class="service-num">05</span>
+        <h3>Strategic Advisory</h3>
+        <p>Ongoing access to strategic thinking, partnership guidance, and relationship development.</p>
+        <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20454/2MH7Z6BSFFYKKBX73M" target="_blank" class="cta-link">Discuss Advisory →</a>
+      </div>
+      <div class="service-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <span class="service-num">06</span>
+        <h3>Strategic Convenings &amp; Workshops</h3>
+        <p>Intentional events connecting founders, vendors, institutions, and community leaders.</p>
+        <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20514/M4XXUIWNG4XMA01YXL" target="_blank" class="cta-link">Attend or Host →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process-section section-pad" id="process">
+  <div class="section-container">
+    <div class="section-header" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+      <p class="section-eyebrow">How It Works</p>
+      <h2 class="section-title">From clarity to connection to collaboration.</h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><div class="step-icon">01</div><div><h4>Assess</h4><p>Your goals, barriers, and current relationships.</p></div></div>
+      <div class="process-step" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><div class="step-icon">02</div><div><h4>Map</h4><p>Gaps, opportunities, and aligned partners.</p></div></div>
+      <div class="process-step" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><div class="step-icon">03</div><div><h4>Connect</h4><p>Intentional introductions with context.</p></div></div>
+      <div class="process-step" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><div class="step-icon">04</div><div><h4>Facilitate</h4><p>Define roles, expectations, and structure.</p></div></div>
+      <div class="process-step" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><div class="step-icon">05</div><div><h4>Activate</h4><p>Forward motion, not dependency.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="audience">
+  <div class="section-container">
+    <div class="section-header" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+      <p class="section-eyebrow">Who We Serve</p>
+      <h2 class="section-title">Built for organizations that grow through relationships.</h2>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Founder-Led Businesses</h4><p>You have momentum but need access to vendors, partners, and growth opportunities.</p></div>
+      <div class="audience-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Community-Facing &amp; Cultural Brands</h4><p>Your work depends on trust, audience connection, and programming that resonates.</p></div>
+      <div class="audience-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Nonprofits &amp; Mission-Driven Orgs</h4><p>You need partnership strategy, community connections, or vendor support.</p></div>
+      <div class="audience-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Institutions Seeking Community</h4><p>Universities, chambers, and funders seeking genuine connections.</p></div>
+      <div class="audience-item" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);"><h4>Vendors &amp; Service Providers</h4><p>Specialists seeking aligned referrals, collaborations, and new opportunities.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="partners-clients-section section-pad">
+  <div class="section-container">
+    <div class="section-header" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+      <p class="section-eyebrow">Partners &amp; Clients</p>
+      <h2 class="section-title">Organizations we're building with.</h2>
+      <p class="section-subtitle">OpenBridge is actively developing strategic relationships across multiple sectors.</p>
+    </div>
+    <div class="logo-bar">
+      <span class="logo-tag">Kiln</span>
+      <span class="logo-tag">Ampersound Media Group</span>
+      <span class="logo-tag">ADR Solutions</span>
+      <span class="logo-tag">Dreamers Wish Foundation</span>
+      <span class="logo-tag">Trident Concierge Services</span>
+      <span class="logo-tag">Style the World Fashion</span>
+      <span class="logo-tag">Bari Gold</span>
+      <span class="logo-tag">Labour of Love</span>
+    </div>
+  </div>
+</section>
+
+<section class="founders-section section-pad-lg" id="founders">
+  <div class="section-container">
+    <div class="section-header" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+      <p class="section-eyebrow">Who We Are</p>
+      <h2 class="section-title">Built by people who believe access should not require gatekeeping.</h2>
+    </div>
+    <div class="founders-grid">
+      <div class="founder-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <div class="founder-photo-placeholder">[Photo: Afia Chin]</div>
+        <h3>Afia Chin</h3>
+        <p class="role">Co-Founder</p>
+        <p class="bio">Afia's work has always been rooted in connection: between people, ideas, and possibilities. With a background spanning business development, partnerships, public engagement, and creative leadership, she brings both structure and imagination to everything she does. She has a gift for seeing the bigger picture while understanding the human details that make ideas resonate. At OpenBridge, she helps clients move from uncertainty to clarity, guiding them to uncover opportunities, shape their vision, and build relationships that turn intention into action.</p>
+      </div>
+      <div class="founder-card" style="opacity: 0; transform: translateY(16px); transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+        <div class="founder-photo-placeholder">[Photo: Mechelle Nance]</div>
+        <h3>Mechelle Nance</h3>
+        <p class="role">Co-Founder</p>
+        <p class="bio">Mechelle has always believed that the strongest opportunities come from genuine relationships. Known as the person who "knows someone for everything," she has a natural ability to connect people in ways that feel thoughtful, intentional, and mutually beneficial. With experience in client experience, partnership development, and resource coordination, she brings a grounded, people-first approach. At OpenBridge, Mechelle focuses on building trust and creating meaningful connections, helping businesses and organizations access the right support, form aligned partnerships, and grow through collaboration that feels authentic and sustainable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta" id="contact">
+  <div class="final-cta-inner">
+    <h2>The right relationships are closer than you think.</h2>
+    <p class="sub">Whether you need strategic clarity, a trusted vendor, a partnership strategy, or a facilitated collaboration, we're here to help you move forward.</p>
+    <div class="final-cta-links">
+      <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20454/2MH7Z6BSFFYKKBX73M" target="_blank">Start a Conversation</a>
+      <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20474/JGJMTMJ8D4PPZ7UVHB" target="_blank" class="outline-btn">Submit a Project Inquiry</a>
+      <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20494/ZJH79VHLO6Q59OOCAT" target="_blank" class="outline-btn">Discuss a Partnership</a>
+      <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20514/M4XXUIWNG4XMA01YXL" target="_blank" class="outline-btn">Events &amp; Workshops</a>
+      <a href="https://forms.clickup.com/9014355285/f/8cmr9an-20534/SHYUJU2737RUZE18IW" target="_blank" class="outline-btn">Join the Network</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">OpenBridge Advisors</p>
+      <p class="footer-tagline">Ecosystem Strategy. Partnership Advisory. Community Intelligence.</p>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="https://app.clickup-embedded-html.com/#about">About</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#services">Services</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#process">How It Works</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#founders">Who We Are</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Connect</h5>
+      <ul>
+        <li><a href="mailto:contact@openbridgeadvisors.com">contact@openbridgeadvisors.com</a></li>
+        <li><a href="https://forms.clickup.com/9014355285/f/8cmr9an-20534/SHYUJU2737RUZE18IW" target="_blank">Partner Network</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#">LinkedIn</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#">Instagram</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Legal</h5>
+      <ul>
+        <li><a href="https://app.clickup-embedded-html.com/#">Privacy Policy</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#">Terms of Service</a></li>
+        <li><a href="https://app.clickup-embedded-html.com/#">Referral Disclosure</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 OpenBridge Advisors LLC. All rights reserved.</span>
+    <span>Denver, CO · Serving clients nationally</span>
+  </div>
+</footer>
+
+<script data-activated="true">
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 20); }, { passive: true });
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) { entry.target.style.opacity = '1'; entry.target.style.transform = 'translateY(0)'; observer.unobserve(entry.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.section-header, .service-card, .what-item, .audience-item, .process-step, .founder-card').forEach(el => {
+  el.style.opacity = '0'; el.style.transform = 'translateY(16px)';
+  el.style.transition = 'opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)';
+  observer.observe(el);
+});
+</script>
+
+</div></cu-root><script type="importmap">{ "imports": {"./main.js":"./main-c663023f40.js","./common.js":"./common-346d096d08.js","./startRecording.js":"./startRecording-64d0ada292.js","./profiler.js":"./profiler-bf5a74654f.js","./rolldown-runtime.js":"./rolldown-runtime-2681143a8f.js"} }</script><script src="./polyfills-G46XNRBD.js" type="module" crossorigin="anonymous"></script><script src="./main-c663023f40.js" type="module" crossorigin="anonymous"></script><div class="design-ui-credit" aria-hidden="true" style="">💜 by ClickUp Brain</div></body></html>
